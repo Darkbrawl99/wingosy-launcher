@@ -7,7 +7,7 @@
   },
   "package": {
     "productName": "Wingosy Launcher",
-    "version": "0.0.236"
+    "version": "0.0.237"
   },
   "tauri": {
     "allowlist": {
