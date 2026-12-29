@@ -1,7 +1,7 @@
 {
   "name": "wingosy-launcher",
   "private": true,
-  "version": "0.0.247",
+  "version": "0.0.248",
   "packageManager": "npm@11.12.1",
   "type": "module",
   "engines": {
